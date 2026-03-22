@@ -10,4 +10,4 @@ COPY . .
 
 EXPOSE 8000
 
-CMD ["python", "inference.py"]
+CMD ["python", "knn_inference.py"]
